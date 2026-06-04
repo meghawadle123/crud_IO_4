@@ -1,0 +1,29 @@
+<ul class="list-group" *ngIf="gettodoArr.length>0;else Notodo">
+    <li class="list-group-item d-flex justify-content-between" *ngFor="let todo of gettodoArr;trackBy:trackbyFun">
+        <strong>
+            {{todo.todoItem}}
+        </strong>
+
+        <div>
+            <button 
+            (click)="onEdit(todo)"
+            mat-mini-fab color="primary">
+                <mat-icon>
+                    edit
+                </mat-icon>
+            </button>
+
+            <button
+            (click)="onRemove(todo.id)"
+             mat-mini-fab color="warn">
+                <mat-icon>
+                    delete
+                </mat-icon>
+            </button>
+        </div>
+    </li>
+</ul>
+
+<ng-template #Notodo>
+    <p>No data Availbale</p>
+</ng-template>
