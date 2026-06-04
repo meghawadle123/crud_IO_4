@@ -16,6 +16,9 @@ import { GetconfirmComponent } from './shared/component/getconfirm/getconfirm.co
 import { StudentDashboardComponent } from './shared/component/student-dashboard/student-dashboard.component';
 import { StudentTableComponent } from './shared/component/student-table/student-table.component';
 import { StudentFormComponent } from './shared/component/student-form/student-form.component';
+import { PostDashboardComponent } from './shared/component/post-dashboard/post-dashboard.component';
+import { PostFormComponent } from './shared/component/post-form/post-form.component';
+import { PostCardComponent } from './shared/component/post-card/post-card.component';
 
 @NgModule({
   declarations: [
@@ -26,7 +29,10 @@ import { StudentFormComponent } from './shared/component/student-form/student-fo
     GetconfirmComponent,
     StudentDashboardComponent,
     StudentTableComponent,
-    StudentFormComponent
+    StudentFormComponent,
+    PostDashboardComponent,
+    PostFormComponent,
+    PostCardComponent
   ],
   imports: [
     BrowserModule,
